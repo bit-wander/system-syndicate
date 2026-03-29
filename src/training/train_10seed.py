@@ -65,7 +65,7 @@ class SimpleDataset(Dataset):
     def __len__(self):
         return len(self.texts)
 
-    def __get_item__(self, idx):
+    def __getitem__(self, idx):
         encoding = self.tokenizer(
             self.texts[idx],
             max_length=self.max_length,
